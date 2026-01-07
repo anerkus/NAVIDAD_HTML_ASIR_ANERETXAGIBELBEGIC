@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>Formularios 2</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h1>Formulario 2</h1>
+        <form action="registrardatos.php" method="post">
+            Ingrese su nombre:
+            <input type="text" name="nombre" size="20" maxlength="20"><br>
+            telefono:
+            <input type="text" value="+34" name="telefono" maxlength="12"><br>
+            <button type="submit">Enviar <br><img src="send.webp" alt="envio" width="66"></button>
+            <button type="reset">Borrar <br><img src="delete.webp" alt="borrado" width="66"></button>
+        </form>
+        <form action="registrardatos.php" method="post">
+            <fieldset>
+                <legend>Barrio</legend>
+                En que barrio vives?<br>
+                Carabanchel <input type="button" name="boton1" value="marcar"><br>
+                Usera <input type="button" name="boton2" value="marcar"><br>
+                Vallecas <input type="button" name="boton3" value="marcar"><br>
+            </fieldset>
+        </form>
+        <form action="registrardatos.php" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend> foto</legend>
+                <input type="text" name="nombre" size="15" value="tamaño carnet" readonly><br>
+                Selecciona la foto:
+                <input type="file" name="foto"><br>
+                <input type="submit" value="Enviar">
+            </fieldset>
+        <form action="registrardatos.php" method="post">
+            <input type="text" name="text1" size="5" value="1" tabindex="1">
+            <input type="text" name="text2" size="5" value="2" tabindex="2">
+            <input type="text" name="text3" size="5" value="3" tabindex="3">
+        </form>
+        <form action="registrardatos.php" method="post">
+            <input type="radio" name="seccion" value="menor" disabled>menor de edad<br>
+            <input type="radio" name="seccion" value="adulto">mayor de edad<br>
+        </form>
+        <form action="aeb869@educa.madrid.org?subject=contacto de formulario" method="post" enctype="text/plain">
+            <h2>contacto</h2>
+            <label for="mensaje">mensaje</label>
+            <input type="text" name="mensaje" size="30" value="introduce mensaje"><br>
+            <input type="submit" value="enviar">
+        </form>
+    </body>
+</html>

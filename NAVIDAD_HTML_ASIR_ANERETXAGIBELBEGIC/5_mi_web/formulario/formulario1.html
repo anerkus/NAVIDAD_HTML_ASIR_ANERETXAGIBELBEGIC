@@ -1,0 +1,65 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<html>
+    <head>
+        <title>dos</title>
+        <meta charset="UTF-8">
+        <meta name="segundo proyecto" content="programación">
+    </head>
+    <body>
+        <!--comienzo de la tabla-->
+        <h1>proyecto dos</h1>
+            <table border="1">
+                <caption> institutos</caption>
+                <tr>instituto
+                    <th rowspan="4">centro</th><th>barrio</th><th>instituto</th>
+                </tr>
+                <tr>
+                    <td>carabanchel</td><td>vista alegre</td><td><a href="https://aulavirtual3.educa.madrid.org/ies.vistaalegre.madrid/">web </a></td>
+                </tr>
+                <tr>barrio
+                    </tdZ><td>usera</td><td>luis manuel</td><td rowspan="2">sur</td>
+                </tr>
+                <tr>
+                    <td>villa verde</td><td>maria dolores</td>
+                </tr>
+                <tr>
+                    <td colspan="4">datos</td>
+                </tr>
+            </table>
+        <!--fin de la tabla-->
+        <!--formulario-->
+        <form action="alumnado" method="post">
+            credenciales:<br>
+            nombre del alumno:
+            <input type="text" name="nombre" size="20"> <br>
+            mail:<br>
+            <input type="text" name="mail" size="50"><br>
+            DNI:<br>
+            <input type="text" name="dni" size="9"><br>
+            resumen:<br>
+            <textarea name="comentarios" rows="3" cols="30"></textarea><br>
+            <input type="checkbox" name="diurno">diurno<br>
+            <input type="checkbox" name="nocturno">nocturno<br>
+            <input type="radio" name="tipo" value="1">profesor<br>
+            <input type="radio" name="tipo" value="2">alumno<br>
+            seleccione el centro educativo:
+            <select name="centro">
+                <optgroup label="centro">
+                    <option value="1">vista alegre</option>
+                    <option value="2">luis manuel</option>
+                    <option value="3">maria dolores</option>
+                </optgroup>
+                <optgroup label="barrio">
+                    <option value="4">carabanchel</option>
+                    <option value="5">usera</option>
+                    <option value="6">villa verde</option>
+                </optgroup>
+            </select><br>
+            contraseña:<br>
+            <input type="password" name="clave" size="12"><br>
+            <input type="submit" value="enviar">
+            <input type="reset" value="borrar"><br>
+        </form>
+    </body>
+</html>
